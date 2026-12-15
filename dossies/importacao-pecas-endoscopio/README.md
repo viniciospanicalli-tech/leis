@@ -13,18 +13,23 @@ exige e onde está o texto (neste acervo ou na fonte oficial).
 
 ## A conclusão, em uma frase
 
-Peças **usadas** tiradas de endoscópios comprados em leilão **não têm caminho legal para revenda
-no Brasil** hoje. A Anvisa proíbe importar dispositivo médico usado (RDC 81/2008, Cap. XVIII,
-item 4; RDC 579/2021, art. 4º) e a Secex só licencia partes e peças usadas de bens de capital para
-assistência técnica ou manutenção, e só se não houver produção nacional (Portaria Secex 249/2023,
-arts. 29 e 30). A minuta da nova IN de importação de dispositivos médicos (consulta dirigida de
-2026) repete a regra: para finalidade comercial, só produto **novo ou recondicionado**.
+Para peças **usadas** tiradas de endoscópios comprados em leilão, **não há caminho legal claro
+para revenda no Brasil**, e o caso depende de confirmação da Anvisa e da Secex. A Anvisa proíbe
+importar produto médico usado (RDC 81/2008, Cap. XVIII, item 4; RDC 579/2021, art. 4º), e o item 1
+do mesmo capítulo alcança componentes e acessórios. Mas nenhuma das normas diz expressamente se
+uma peça avulsa retirada de aparelho usado conta como "produto médico usado"; o P&R da RDC 579
+remete as peças à RDC 81/2008. Do lado da Secex, peças usadas de bens de capital listados no
+Anexo V podem ser licenciadas, mas só para uso exclusivo em assistência técnica ou manutenção e se
+não houver produção nacional (Portaria Secex 249/2023, arts. 29 e 30). A minuta da nova IN de
+importação de dispositivos médicos (consulta dirigida de 2026) só admite produto **novo ou
+recondicionado** para finalidade comercial, o que fecharia a questão se for publicada assim.
 
 ## O que é permitido e o que não é
 
 | Situação | Pode? | Base |
 | --- | --- | --- |
-| Importar endoscópio ou peça **usada** para vender | Não | RDC 81/2008, Cap. XVIII, item 4; RDC 579/2021, art. 4º |
+| Importar endoscópio **usado** para vender | Não | RDC 81/2008, Cap. XVIII, item 4; RDC 579/2021, art. 4º |
+| Importar **peça avulsa usada** para vender | Não está claro; tende a não | RDC 81/2008, Cap. XVIII, itens 1 e 4 (alcance sobre peças não explícito); confirmar com a Anvisa |
 | Importar equipamento usado para **recondicionar no Brasil** | Só o detentor do registro na Anvisa, com parecer da Anvisa | RDC 81/2008, Cap. XVIII, item 4.1; RDC 579/2021, art. 4º, parágrafo único |
 | Importar equipamento **recondicionado pelo fabricante** (ou autorizado) com registro vigente | Sim, com AFE e declaração do detentor do registro | RDC 579/2021, arts. 3º XI e 15; RDC 81/2008, Cap. XVIII, item 3 |
 | Importar **peças novas** (componentes) de dispositivo médico | Sim, com anuência da Anvisa na LPCO; AFE dispensada para componente | Anvisa, P&R de 20/02/2025, perguntas 1, 16 e 24; RDC 16/2014, art. 5º, IV |
@@ -54,8 +59,10 @@ arts. 29 e 30). A minuta da nova IN de importação de dispositivos médicos (co
 6. **LPCO da Anvisa** (anuência sanitária): todo componente de dispositivo médico precisa de
    anuência, com rastreabilidade (lote, série ou part number) e indicação de fabricante e
    exportador. [RDC 81/2008](../../reguladores/anvisa/resolucoes/2008/resolucao-rdc-n-81-de-5-de-novembro-de-2008.md).
-7. **LPCO do Decex/Secex**, se o bem for usado (licenciamento não automático, consulta pública de
-   produção nacional de 30 dias). [Portaria Secex 249/2023, arts. 21, 29 a 31, 41 e 42](../../reguladores/mdic/portarias/2023/portaria-secex-n-249-de-4-de-julho-de-2023.md).
+7. **LPCO do Decex/Secex**, se o bem for usado **e** sua NCM estiver no Anexo V da Portaria 249
+   (lista de bens de capital usados; ver lacunas abaixo). Nesse caso há licenciamento não
+   automático e consulta pública de produção nacional de 30 dias. Peças fora do Anexo V não
+   dependem desta licença por essa base, mas continuam sujeitas às regras da Anvisa. [Portaria Secex 249/2023, arts. 21, 29 a 31, 41 e 42](../../reguladores/mdic/portarias/2023/portaria-secex-n-249-de-4-de-julho-de-2023.md).
 8. **Despacho aduaneiro e tributos**: II, IPI, PIS/Cofins-Importação e ICMS sobre o valor aduaneiro;
    a partir de 2027 entram CBS e IBS (LC 214/2025). Ver [receita-federal.md](receita-federal.md).
 9. **Depois da importação**: rastreabilidade, tecnovigilância e, para equipamento usado de uso
