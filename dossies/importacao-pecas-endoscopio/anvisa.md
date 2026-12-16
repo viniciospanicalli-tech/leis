@@ -1,6 +1,6 @@
 # Anvisa: normas sanitárias e regularização
 
-[Voltar ao índice](README.md) · Última verificação: 15/12/2026
+[Voltar ao índice](README.md) · Última verificação: 16/12/2026
 
 ## Normas em vigor
 
@@ -24,6 +24,23 @@ Fonte: [P&R do webinar "Anuência de importação de produtos sujeitos à interv
 - **Pergunta 23**: **acessórios** que constam do registro do aparelho são tratados como produto acabado, então exigem AFE para importar.
 - **Pergunta 24**: peças para manutenção também precisam declarar fabricante e exportador na licença.
 - **Pergunta 35**: dispositivo não regularizado só entra para teste, pesquisa ou exposição; para comércio é vedado.
+
+### P&R da RDC 579/2021 (3ª edição, 20/08/2024), consultado em 16/12/2026
+
+Fonte: [PDF gov.br/anvisa](https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/produtos-para-a-saude/manuais/per-rdc-579-de-2021.pdf/@@download/file/Perguntas%20%20Respostas%20-%20RDC%20579%20de%202021%20V2%20(22-11-2022).pdf).
+
+- **Pergunta 10**: a importação de partes, peças, componentes e materiais de reposição usados na manutenção de equipamentos médicos segue a RDC 81/2008 (a RDC 579 não trata disso).
+- **Perguntas 11 e 101**: venda ou doação de equipamento usado para outros fins, como desmanche por empresa que não faz atendimento clínico, "foge ao escopo" da RDC 579; a responsabilidade por comercialização irregular é do serviço de saúde.
+- **Perguntas 26 e 28**: a RDC 579 não regulamenta a comercialização de peças e partes de equipamentos.
+- **Pergunta 34**: importar equipamento usado continua proibido, salvo para recondicionar no país, e só pelo detentor do registro.
+- **Pergunta 66**: não há legislação sanitária vigente que regule a assistência técnica.
+- **Pergunta 104**: quem recondiciona no Brasil precisa de AFE de fabricação.
+
+### Pontos de leitura das normas (16/12/2026)
+
+- RDC 81/2008, Cap. I, item 1.38, "f": "produto médico" inclui **acessórios**; "g" define produto médico usado. Logo, acessório usado cai na vedação do Cap. XVIII, item 4. Para **componente** a norma não é explícita.
+- RDC 579/2021, art. 3º, XI, "b": no recondicionamento, componentes críticos ou desgastados são substituídos por componentes **novos ou recondicionados**; peça usada sem recondicionamento não atende a esse requisito.
+- RDC 16/2014, art. 5º, IV: a dispensa de AFE é para componentes "destinados à fabricação". A pergunta 16 do P&R de 2025 fala genericamente em componentes; a aplicação a quem revende peças para manutenção não está clara.
 
 Mais material: [Perguntas e respostas sobre a RDC 579/2021](https://www.gov.br/anvisa/pt-br/centraisdeconteudo/publicacoes/produtos-para-a-saude/manuais/per-rdc-579-de-2021.pdf)
 e a página [Informações gerais de importação](https://www.gov.br/anvisa/pt-br/assuntos/paf/anuencia/controle-administrativo-anvisa-no-comercio-exterior/importacao-de-produtos/informacoes-gerais),
