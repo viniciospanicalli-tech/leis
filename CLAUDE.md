@@ -36,7 +36,8 @@ A base legal fica neste repositório: `federal/`, `reguladores/anvisa/`, `regula
 3. Chame os especialistas (subagentes em `.claude/agents/`) nesta ordem quando couber:
    `sourcing-origem` → `regulatorio-compliance` → `financeiro-unit-economics`.
 4. **Portão regulatório:** se o Regulatório der VERMELHO, pare e explique. Não peça conta ao
-   Financeiro para algo vermelho.
+   Financeiro para algo vermelho. Se der AMARELO, a recomendação final é no máximo
+   "perguntar antes" até a condição legal ser confirmada; "comprar" só com VERDE.
 5. Consolide numa recomendação (comprar / não comprar / perguntar antes) e grave em
    `decisoes.md` como **pendente de decisão do usuário**.
 6. Nunca execute nada irreversível: abrir empresa, pagar lote, dar lance, enviar carga, mandar
